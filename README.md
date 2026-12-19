@@ -24,6 +24,16 @@
 
 L'interface sépare la présentation du menu de sa logique métier. Elle peut ainsi servir de base à un menu personnel, un garage, un métier, une boutique RP, un menu d'administration ou toute autre ressource FiveM.
 
+---
+
+## 📸 Aperçu
+
+<div align="center">
+    <img src="https://r2.fivemanage.com/mgaG0hkUqj34QOco9pP1Y/Captured'cran2026-12-19192419.png" alt="Aperçu de WebRageUI" width="850">
+</div>
+
+---
+
 ### Fonctionnalités
 
 | Fonction | Description |
